@@ -1,0 +1,31 @@
+model,class,class_name,accuracy,confused_with,confused_with_name
+cnn,30,Ice/snow,0.5200,11,Right of way
+cnn,21,Double curve,0.6667,19,Dangerous curve L
+cnn,41,End no passing,0.8167,9,No passing
+cnn,42,End no passing >3.5t,0.8444,12,Priority road
+cnn,40,Roundabout,0.8667,25,Road work
+cnn_aug,42,End no passing >3.5t,0.7111,41,End no passing
+cnn_aug,21,Double curve,0.8222,26,Traffic signals
+cnn_aug,22,Bumpy road,0.8333,20,Dangerous curve R
+cnn_aug,30,Ice/snow,0.8467,20,Dangerous curve R
+cnn_aug,23,Slippery road,0.8600,20,Dangerous curve R
+resnet,21,Double curve,0.5667,19,Dangerous curve L
+resnet,30,Ice/snow,0.6467,5,Speed limit 80
+resnet,20,Dangerous curve R,0.6556,19,Dangerous curve L
+resnet,39,Keep left,0.7222,38,Keep right
+resnet,22,Bumpy road,0.7833,25,Road work
+resnet_aug,27,Pedestrians,0.7167,28,Children crossing
+resnet_aug,30,Ice/snow,0.8000,29,Bicycles crossing
+resnet_aug,22,Bumpy road,0.8417,25,Road work
+resnet_aug,18,General caution,0.8718,24,Road narrows R
+resnet_aug,40,Roundabout,0.8778,5,Speed limit 80
+vit,21,Double curve,0.4667,18,General caution
+vit,41,End no passing,0.5500,32,End restrictions
+vit,30,Ice/snow,0.5600,29,Bicycles crossing
+vit,27,Pedestrians,0.5833,20,Dangerous curve R
+vit,0,Speed limit 20,0.6167,4,Speed limit 70
+vit_aug,0,Speed limit 20,0.3667,1,Speed limit 30
+vit_aug,21,Double curve,0.3667,18,General caution
+vit_aug,41,End no passing,0.4667,32,End restrictions
+vit_aug,27,Pedestrians,0.4833,30,Ice/snow
+vit_aug,39,Keep left,0.5222,33,Turn right ahead

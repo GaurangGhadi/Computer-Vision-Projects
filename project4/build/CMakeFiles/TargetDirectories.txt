@@ -1,0 +1,7 @@
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/calibar.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/features.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/orb_ar.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/pointcloud.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/calibar_gl.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/edit_cache.dir
+/home/gaurangghadi/Computer Vision/project4/build/CMakeFiles/rebuild_cache.dir

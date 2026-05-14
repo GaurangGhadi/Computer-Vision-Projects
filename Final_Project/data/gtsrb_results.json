@@ -1,0 +1,281 @@
+{
+  "project": "CS 5330 Final Project: Traffic Sign Recognition on GTSRB",
+  "author": "Gaurang Ghadi",
+  "dataset": {
+    "name": "GTSRB",
+    "num_classes": 43,
+    "train_images": 26640,
+    "test_images": 12630,
+    "source": "torchvision.datasets.GTSRB"
+  },
+  "hardware": "CPU only (no GPU)",
+  "models": {
+    "cnn": {
+      "num_params": 309963,
+      "test_accuracy": 0.9659,
+      "train_time_s": 414.97,
+      "train_time_min": 6.92,
+      "top5_hardest_classes": [
+        {
+          "class_id": 30,
+          "class_name": "Ice/snow",
+          "accuracy": 0.52,
+          "confused_with_id": 11,
+          "confused_with_name": "Right of way"
+        },
+        {
+          "class_id": 21,
+          "class_name": "Double curve",
+          "accuracy": 0.6667,
+          "confused_with_id": 19,
+          "confused_with_name": "Dangerous curve L"
+        },
+        {
+          "class_id": 41,
+          "class_name": "End no passing",
+          "accuracy": 0.8167,
+          "confused_with_id": 9,
+          "confused_with_name": "No passing"
+        },
+        {
+          "class_id": 42,
+          "class_name": "End no passing >3.5t",
+          "accuracy": 0.8444,
+          "confused_with_id": 12,
+          "confused_with_name": "Priority road"
+        },
+        {
+          "class_id": 40,
+          "class_name": "Roundabout",
+          "accuracy": 0.8667,
+          "confused_with_id": 25,
+          "confused_with_name": "Road work"
+        }
+      ]
+    },
+    "cnn_aug": {
+      "num_params": 309963,
+      "test_accuracy": 0.9598,
+      "train_time_s": 590.21,
+      "train_time_min": 9.84,
+      "top5_hardest_classes": [
+        {
+          "class_id": 42,
+          "class_name": "End no passing >3.5t",
+          "accuracy": 0.7111,
+          "confused_with_id": 41,
+          "confused_with_name": "End no passing"
+        },
+        {
+          "class_id": 21,
+          "class_name": "Double curve",
+          "accuracy": 0.8222,
+          "confused_with_id": 26,
+          "confused_with_name": "Traffic signals"
+        },
+        {
+          "class_id": 22,
+          "class_name": "Bumpy road",
+          "accuracy": 0.8333,
+          "confused_with_id": 20,
+          "confused_with_name": "Dangerous curve R"
+        },
+        {
+          "class_id": 30,
+          "class_name": "Ice/snow",
+          "accuracy": 0.8467,
+          "confused_with_id": 20,
+          "confused_with_name": "Dangerous curve R"
+        },
+        {
+          "class_id": 23,
+          "class_name": "Slippery road",
+          "accuracy": 0.86,
+          "confused_with_id": 20,
+          "confused_with_name": "Dangerous curve R"
+        }
+      ]
+    },
+    "resnet": {
+      "num_params": 11198571,
+      "test_accuracy": 0.9409,
+      "train_time_s": 846.63,
+      "train_time_min": 14.11,
+      "top5_hardest_classes": [
+        {
+          "class_id": 21,
+          "class_name": "Double curve",
+          "accuracy": 0.5667,
+          "confused_with_id": 19,
+          "confused_with_name": "Dangerous curve L"
+        },
+        {
+          "class_id": 30,
+          "class_name": "Ice/snow",
+          "accuracy": 0.6467,
+          "confused_with_id": 5,
+          "confused_with_name": "Speed limit 80"
+        },
+        {
+          "class_id": 20,
+          "class_name": "Dangerous curve R",
+          "accuracy": 0.6556,
+          "confused_with_id": 19,
+          "confused_with_name": "Dangerous curve L"
+        },
+        {
+          "class_id": 39,
+          "class_name": "Keep left",
+          "accuracy": 0.7222,
+          "confused_with_id": 38,
+          "confused_with_name": "Keep right"
+        },
+        {
+          "class_id": 22,
+          "class_name": "Bumpy road",
+          "accuracy": 0.7833,
+          "confused_with_id": 25,
+          "confused_with_name": "Road work"
+        }
+      ]
+    },
+    "resnet_aug": {
+      "num_params": 11198571,
+      "test_accuracy": 0.9617,
+      "train_time_s": 1116.53,
+      "train_time_min": 18.61,
+      "top5_hardest_classes": [
+        {
+          "class_id": 27,
+          "class_name": "Pedestrians",
+          "accuracy": 0.7167,
+          "confused_with_id": 28,
+          "confused_with_name": "Children crossing"
+        },
+        {
+          "class_id": 30,
+          "class_name": "Ice/snow",
+          "accuracy": 0.8,
+          "confused_with_id": 29,
+          "confused_with_name": "Bicycles crossing"
+        },
+        {
+          "class_id": 22,
+          "class_name": "Bumpy road",
+          "accuracy": 0.8417,
+          "confused_with_id": 25,
+          "confused_with_name": "Road work"
+        },
+        {
+          "class_id": 18,
+          "class_name": "General caution",
+          "accuracy": 0.8718,
+          "confused_with_id": 24,
+          "confused_with_name": "Road narrows R"
+        },
+        {
+          "class_id": 40,
+          "class_name": "Roundabout",
+          "accuracy": 0.8778,
+          "confused_with_id": 5,
+          "confused_with_name": "Speed limit 80"
+        }
+      ]
+    },
+    "vit": {
+      "num_params": 853931,
+      "test_accuracy": 0.8939,
+      "train_time_s": 13495.93,
+      "train_time_min": 224.93,
+      "top5_hardest_classes": [
+        {
+          "class_id": 21,
+          "class_name": "Double curve",
+          "accuracy": 0.4667,
+          "confused_with_id": 18,
+          "confused_with_name": "General caution"
+        },
+        {
+          "class_id": 41,
+          "class_name": "End no passing",
+          "accuracy": 0.55,
+          "confused_with_id": 32,
+          "confused_with_name": "End restrictions"
+        },
+        {
+          "class_id": 30,
+          "class_name": "Ice/snow",
+          "accuracy": 0.56,
+          "confused_with_id": 29,
+          "confused_with_name": "Bicycles crossing"
+        },
+        {
+          "class_id": 27,
+          "class_name": "Pedestrians",
+          "accuracy": 0.5833,
+          "confused_with_id": 20,
+          "confused_with_name": "Dangerous curve R"
+        },
+        {
+          "class_id": 0,
+          "class_name": "Speed limit 20",
+          "accuracy": 0.6167,
+          "confused_with_id": 4,
+          "confused_with_name": "Speed limit 70"
+        }
+      ]
+    },
+    "vit_aug": {
+      "num_params": 853931,
+      "test_accuracy": 0.8453,
+      "train_time_s": 14930.49,
+      "train_time_min": 248.84,
+      "top5_hardest_classes": [
+        {
+          "class_id": 0,
+          "class_name": "Speed limit 20",
+          "accuracy": 0.3667,
+          "confused_with_id": 1,
+          "confused_with_name": "Speed limit 30"
+        },
+        {
+          "class_id": 21,
+          "class_name": "Double curve",
+          "accuracy": 0.3667,
+          "confused_with_id": 18,
+          "confused_with_name": "General caution"
+        },
+        {
+          "class_id": 41,
+          "class_name": "End no passing",
+          "accuracy": 0.4667,
+          "confused_with_id": 32,
+          "confused_with_name": "End restrictions"
+        },
+        {
+          "class_id": 27,
+          "class_name": "Pedestrians",
+          "accuracy": 0.4833,
+          "confused_with_id": 30,
+          "confused_with_name": "Ice/snow"
+        },
+        {
+          "class_id": 39,
+          "class_name": "Keep left",
+          "accuracy": 0.5222,
+          "confused_with_id": 33,
+          "confused_with_name": "Turn right ahead"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "best_overall_model": "cnn",
+    "best_accuracy": 0.9659,
+    "augmentation_effects": {
+      "cnn_delta": -0.0061,
+      "resnet_delta": 0.0208,
+      "vit_delta": -0.0486
+    }
+  }
+}

@@ -1,0 +1,389 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+
+=== Evaluating: cnn ===
+Test accuracy: 96.59%
+Params: 309,963
+Training time: 415.0s (6.9 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 100.00%
+   1 Speed limit 30           : 99.72%
+   2 Speed limit 50           : 99.87%
+   3 Speed limit 60           : 97.78%
+   4 Speed limit 70           : 97.73%
+   5 Speed limit 80           : 96.98%
+   6 End speed limit 80       : 87.33% <-- BELOW 90%
+   7 Speed limit 100          : 92.89%
+   8 Speed limit 120          : 92.67%
+   9 No passing               : 100.00%
+  10 No passing >3.5t         : 99.24%
+  11 Right of way             : 99.52%
+  12 Priority road            : 100.00%
+  13 Yield                    : 99.44%
+  14 Stop                     : 100.00%
+  15 No vehicles              : 100.00%
+  16 No vehicles >3.5t        : 100.00%
+  17 No entry                 : 94.44%
+  18 General caution          : 90.51%
+  19 Dangerous curve L        : 100.00%
+  20 Dangerous curve R        : 100.00%
+  21 Double curve             : 66.67% <-- BELOW 90%
+  22 Bumpy road               : 89.17% <-- BELOW 90%
+  23 Slippery road            : 98.00%
+  24 Road narrows R           : 98.89%
+  25 Road work                : 97.92%
+  26 Traffic signals          : 93.33%
+  27 Pedestrians              : 98.33%
+  28 Children crossing        : 100.00%
+  29 Bicycles crossing        : 98.89%
+  30 Ice/snow                 : 52.00% <-- BELOW 90%
+  31 Wild animals             : 98.89%
+  32 End restrictions         : 100.00%
+  33 Turn right ahead         : 98.57%
+  34 Turn left ahead          : 100.00%
+  35 Ahead only               : 98.97%
+  36 Go straight or R         : 95.83%
+  37 Go straight or L         : 98.33%
+  38 Keep right               : 95.94%
+  39 Keep left                : 91.11%
+  40 Roundabout               : 86.67% <-- BELOW 90%
+  41 End no passing           : 81.67% <-- BELOW 90%
+  42 End no passing >3.5t     : 84.44% <-- BELOW 90%
+
+Top 5 hardest classes:
+  class 30 Ice/snow                 : 52.00% (confused with class 11: Right of way)
+  class 21 Double curve             : 66.67% (confused with class 19: Dangerous curve L)
+  class 41 End no passing           : 81.67% (confused with class 9: No passing)
+  class 42 End no passing >3.5t     : 84.44% (confused with class 12: Priority road)
+  class 40 Roundabout               : 86.67% (confused with class 25: Road work)
+
+=== Evaluating: cnn_aug ===
+Test accuracy: 95.98%
+Params: 309,963
+Training time: 590.2s (9.8 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 98.33%
+   1 Speed limit 30           : 95.42%
+   2 Speed limit 50           : 99.33%
+   3 Speed limit 60           : 98.67%
+   4 Speed limit 70           : 98.79%
+   5 Speed limit 80           : 95.71%
+   6 End speed limit 80       : 99.33%
+   7 Speed limit 100          : 99.11%
+   8 Speed limit 120          : 96.67%
+   9 No passing               : 98.12%
+  10 No passing >3.5t         : 99.39%
+  11 Right of way             : 92.38%
+  12 Priority road            : 92.03%
+  13 Yield                    : 99.58%
+  14 Stop                     : 97.41%
+  15 No vehicles              : 99.52%
+  16 No vehicles >3.5t        : 95.33%
+  17 No entry                 : 88.61% <-- BELOW 90%
+  18 General caution          : 96.92%
+  19 Dangerous curve L        : 93.33%
+  20 Dangerous curve R        : 100.00%
+  21 Double curve             : 82.22% <-- BELOW 90%
+  22 Bumpy road               : 83.33% <-- BELOW 90%
+  23 Slippery road            : 86.00% <-- BELOW 90%
+  24 Road narrows R           : 98.89%
+  25 Road work                : 95.00%
+  26 Traffic signals          : 100.00%
+  27 Pedestrians              : 100.00%
+  28 Children crossing        : 93.33%
+  29 Bicycles crossing        : 100.00%
+  30 Ice/snow                 : 84.67% <-- BELOW 90%
+  31 Wild animals             : 87.78% <-- BELOW 90%
+  32 End restrictions         : 100.00%
+  33 Turn right ahead         : 99.52%
+  34 Turn left ahead          : 100.00%
+  35 Ahead only               : 98.21%
+  36 Go straight or R         : 100.00%
+  37 Go straight or L         : 93.33%
+  38 Keep right               : 95.51%
+  39 Keep left                : 98.89%
+  40 Roundabout               : 87.78% <-- BELOW 90%
+  41 End no passing           : 93.33%
+  42 End no passing >3.5t     : 71.11% <-- BELOW 90%
+
+Top 5 hardest classes:
+  class 42 End no passing >3.5t     : 71.11% (confused with class 41: End no passing)
+  class 21 Double curve             : 82.22% (confused with class 26: Traffic signals)
+  class 22 Bumpy road               : 83.33% (confused with class 20: Dangerous curve R)
+  class 30 Ice/snow                 : 84.67% (confused with class 20: Dangerous curve R)
+  class 23 Slippery road            : 86.00% (confused with class 20: Dangerous curve R)
+
+=== Evaluating: resnet ===
+Test accuracy: 94.09%
+Params: 11,198,571
+Training time: 846.6s (14.1 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 85.00% <-- BELOW 90%
+   1 Speed limit 30           : 96.67%
+   2 Speed limit 50           : 97.33%
+   3 Speed limit 60           : 90.44%
+   4 Speed limit 70           : 96.52%
+   5 Speed limit 80           : 84.92% <-- BELOW 90%
+   6 End speed limit 80       : 90.00%
+   7 Speed limit 100          : 95.33%
+   8 Speed limit 120          : 91.78%
+   9 No passing               : 96.46%
+  10 No passing >3.5t         : 99.70%
+  11 Right of way             : 93.57%
+  12 Priority road            : 96.81%
+  13 Yield                    : 99.72%
+  14 Stop                     : 96.67%
+  15 No vehicles              : 99.52%
+  16 No vehicles >3.5t        : 99.33%
+  17 No entry                 : 95.28%
+  18 General caution          : 90.26%
+  19 Dangerous curve L        : 90.00%
+  20 Dangerous curve R        : 65.56% <-- BELOW 90%
+  21 Double curve             : 56.67% <-- BELOW 90%
+  22 Bumpy road               : 78.33% <-- BELOW 90%
+  23 Slippery road            : 97.33%
+  24 Road narrows R           : 84.44% <-- BELOW 90%
+  25 Road work                : 97.08%
+  26 Traffic signals          : 95.00%
+  27 Pedestrians              : 98.33%
+  28 Children crossing        : 98.67%
+  29 Bicycles crossing        : 92.22%
+  30 Ice/snow                 : 64.67% <-- BELOW 90%
+  31 Wild animals             : 95.56%
+  32 End restrictions         : 98.33%
+  33 Turn right ahead         : 95.71%
+  34 Turn left ahead          : 100.00%
+  35 Ahead only               : 96.67%
+  36 Go straight or R         : 99.17%
+  37 Go straight or L         : 91.67%
+  38 Keep right               : 97.68%
+  39 Keep left                : 72.22% <-- BELOW 90%
+  40 Roundabout               : 85.56% <-- BELOW 90%
+  41 End no passing           : 85.00% <-- BELOW 90%
+  42 End no passing >3.5t     : 85.56% <-- BELOW 90%
+
+Top 5 hardest classes:
+  class 21 Double curve             : 56.67% (confused with class 19: Dangerous curve L)
+  class 30 Ice/snow                 : 64.67% (confused with class 5: Speed limit 80)
+  class 20 Dangerous curve R        : 65.56% (confused with class 19: Dangerous curve L)
+  class 39 Keep left                : 72.22% (confused with class 38: Keep right)
+  class 22 Bumpy road               : 78.33% (confused with class 25: Road work)
+
+=== Evaluating: resnet_aug ===
+Test accuracy: 96.17%
+Params: 11,198,571
+Training time: 1116.5s (18.6 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 95.00%
+   1 Speed limit 30           : 99.44%
+   2 Speed limit 50           : 99.60%
+   3 Speed limit 60           : 91.33%
+   4 Speed limit 70           : 96.67%
+   5 Speed limit 80           : 97.14%
+   6 End speed limit 80       : 94.67%
+   7 Speed limit 100          : 98.22%
+   8 Speed limit 120          : 94.67%
+   9 No passing               : 94.38%
+  10 No passing >3.5t         : 99.24%
+  11 Right of way             : 90.71%
+  12 Priority road            : 96.67%
+  13 Yield                    : 99.72%
+  14 Stop                     : 98.89%
+  15 No vehicles              : 100.00%
+  16 No vehicles >3.5t        : 100.00%
+  17 No entry                 : 100.00%
+  18 General caution          : 87.18% <-- BELOW 90%
+  19 Dangerous curve L        : 100.00%
+  20 Dangerous curve R        : 91.11%
+  21 Double curve             : 88.89% <-- BELOW 90%
+  22 Bumpy road               : 84.17% <-- BELOW 90%
+  23 Slippery road            : 98.67%
+  24 Road narrows R           : 97.78%
+  25 Road work                : 98.96%
+  26 Traffic signals          : 93.89%
+  27 Pedestrians              : 71.67% <-- BELOW 90%
+  28 Children crossing        : 97.33%
+  29 Bicycles crossing        : 94.44%
+  30 Ice/snow                 : 80.00% <-- BELOW 90%
+  31 Wild animals             : 99.26%
+  32 End restrictions         : 100.00%
+  33 Turn right ahead         : 96.67%
+  34 Turn left ahead          : 100.00%
+  35 Ahead only               : 96.15%
+  36 Go straight or R         : 99.17%
+  37 Go straight or L         : 91.67%
+  38 Keep right               : 93.04%
+  39 Keep left                : 97.78%
+  40 Roundabout               : 87.78% <-- BELOW 90%
+  41 End no passing           : 96.67%
+  42 End no passing >3.5t     : 100.00%
+
+Top 5 hardest classes:
+  class 27 Pedestrians              : 71.67% (confused with class 28: Children crossing)
+  class 30 Ice/snow                 : 80.00% (confused with class 29: Bicycles crossing)
+  class 22 Bumpy road               : 84.17% (confused with class 25: Road work)
+  class 18 General caution          : 87.18% (confused with class 24: Road narrows R)
+  class 40 Roundabout               : 87.78% (confused with class 5: Speed limit 80)
+
+=== Evaluating: vit ===
+Number of tokens: 64
+/home/gaurangghadi/Computer Vision/Final_Project/src/train_vit.py:114: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(
+Test accuracy: 89.39%
+Params: 853,931
+Training time: 13495.9s (224.9 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 61.67% <-- BELOW 90%
+   1 Speed limit 30           : 95.97%
+   2 Speed limit 50           : 93.07%
+   3 Speed limit 60           : 82.67% <-- BELOW 90%
+   4 Speed limit 70           : 93.18%
+   5 Speed limit 80           : 83.81% <-- BELOW 90%
+   6 End speed limit 80       : 79.33% <-- BELOW 90%
+   7 Speed limit 100          : 94.00%
+   8 Speed limit 120          : 84.44% <-- BELOW 90%
+   9 No passing               : 96.67%
+  10 No passing >3.5t         : 99.09%
+  11 Right of way             : 90.24%
+  12 Priority road            : 90.87%
+  13 Yield                    : 99.58%
+  14 Stop                     : 96.30%
+  15 No vehicles              : 97.14%
+  16 No vehicles >3.5t        : 99.33%
+  17 No entry                 : 86.94% <-- BELOW 90%
+  18 General caution          : 77.18% <-- BELOW 90%
+  19 Dangerous curve L        : 91.67%
+  20 Dangerous curve R        : 88.89% <-- BELOW 90%
+  21 Double curve             : 46.67% <-- BELOW 90%
+  22 Bumpy road               : 74.17% <-- BELOW 90%
+  23 Slippery road            : 66.67% <-- BELOW 90%
+  24 Road narrows R           : 84.44% <-- BELOW 90%
+  25 Road work                : 84.58% <-- BELOW 90%
+  26 Traffic signals          : 80.00% <-- BELOW 90%
+  27 Pedestrians              : 58.33% <-- BELOW 90%
+  28 Children crossing        : 77.33% <-- BELOW 90%
+  29 Bicycles crossing        : 96.67%
+  30 Ice/snow                 : 56.00% <-- BELOW 90%
+  31 Wild animals             : 91.48%
+  32 End restrictions         : 100.00%
+  33 Turn right ahead         : 98.10%
+  34 Turn left ahead          : 98.33%
+  35 Ahead only               : 97.18%
+  36 Go straight or R         : 90.83%
+  37 Go straight or L         : 78.33% <-- BELOW 90%
+  38 Keep right               : 91.30%
+  39 Keep left                : 64.44% <-- BELOW 90%
+  40 Roundabout               : 92.22%
+  41 End no passing           : 55.00% <-- BELOW 90%
+  42 End no passing >3.5t     : 83.33% <-- BELOW 90%
+
+Top 5 hardest classes:
+  class 21 Double curve             : 46.67% (confused with class 18: General caution)
+  class 41 End no passing           : 55.00% (confused with class 32: End restrictions)
+  class 30 Ice/snow                 : 56.00% (confused with class 29: Bicycles crossing)
+  class 27 Pedestrians              : 58.33% (confused with class 20: Dangerous curve R)
+  class  0 Speed limit 20           : 61.67% (confused with class 4: Speed limit 70)
+
+=== Evaluating: vit_aug ===
+Number of tokens: 64
+/home/gaurangghadi/Computer Vision/Final_Project/src/train_vit.py:114: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  self.encoder = nn.TransformerEncoder(
+Test accuracy: 84.53%
+Params: 853,931
+Training time: 14930.5s (248.8 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:49: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:68: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Per-class accuracy:
+   0 Speed limit 20           : 36.67% <-- BELOW 90%
+   1 Speed limit 30           : 85.42% <-- BELOW 90%
+   2 Speed limit 50           : 85.20% <-- BELOW 90%
+   3 Speed limit 60           : 74.00% <-- BELOW 90%
+   4 Speed limit 70           : 84.70% <-- BELOW 90%
+   5 Speed limit 80           : 79.68% <-- BELOW 90%
+   6 End speed limit 80       : 98.00%
+   7 Speed limit 100          : 84.67% <-- BELOW 90%
+   8 Speed limit 120          : 76.22% <-- BELOW 90%
+   9 No passing               : 90.42%
+  10 No passing >3.5t         : 99.85%
+  11 Right of way             : 93.57%
+  12 Priority road            : 88.41% <-- BELOW 90%
+  13 Yield                    : 99.58%
+  14 Stop                     : 92.96%
+  15 No vehicles              : 91.43%
+  16 No vehicles >3.5t        : 100.00%
+  17 No entry                 : 81.94% <-- BELOW 90%
+  18 General caution          : 77.95% <-- BELOW 90%
+  19 Dangerous curve L        : 55.00% <-- BELOW 90%
+  20 Dangerous curve R        : 81.11% <-- BELOW 90%
+  21 Double curve             : 36.67% <-- BELOW 90%
+  22 Bumpy road               : 75.00% <-- BELOW 90%
+  23 Slippery road            : 66.00% <-- BELOW 90%
+  24 Road narrows R           : 86.67% <-- BELOW 90%
+  25 Road work                : 82.08% <-- BELOW 90%
+  26 Traffic signals          : 86.67% <-- BELOW 90%
+  27 Pedestrians              : 48.33% <-- BELOW 90%
+  28 Children crossing        : 68.67% <-- BELOW 90%
+  29 Bicycles crossing        : 81.11% <-- BELOW 90%
+  30 Ice/snow                 : 58.67% <-- BELOW 90%
+  31 Wild animals             : 86.30% <-- BELOW 90%
+  32 End restrictions         : 55.00% <-- BELOW 90%
+  33 Turn right ahead         : 90.00%
+  34 Turn left ahead          : 55.00% <-- BELOW 90%
+  35 Ahead only               : 88.72% <-- BELOW 90%
+  36 Go straight or R         : 95.83%
+  37 Go straight or L         : 75.00% <-- BELOW 90%
+  38 Keep right               : 91.59%
+  39 Keep left                : 52.22% <-- BELOW 90%
+  40 Roundabout               : 97.78%
+  41 End no passing           : 46.67% <-- BELOW 90%
+  42 End no passing >3.5t     : 65.56% <-- BELOW 90%
+
+Top 5 hardest classes:
+  class  0 Speed limit 20           : 36.67% (confused with class 1: Speed limit 30)
+  class 21 Double curve             : 36.67% (confused with class 18: General caution)
+  class 41 End no passing           : 46.67% (confused with class 32: End restrictions)
+  class 27 Pedestrians              : 48.33% (confused with class 30: Ice/snow)
+  class 39 Keep left                : 52.22% (confused with class 33: Turn right ahead)
+/home/gaurangghadi/Computer Vision/Final_Project/src/evaluate_all.py:163: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+=== SUMMARY ===
+Model                 Params   Test Acc     Train Time
+-------------------------------------------------------
+cnn                  309,963     96.59%           415s
+cnn_aug              309,963     95.98%           590s
+resnet            11,198,571     94.09%           847s
+resnet_aug        11,198,571     96.17%          1117s
+vit                  853,931     89.39%         13496s
+vit_aug              853,931     84.53%         14930s
+
+Summary saved to gtsrb_results.csv
+Hardest classes saved to gtsrb_hardest_classes.csv

@@ -1,0 +1,107 @@
+Train set: 26640, Test set: 12630
+ResNet18 Model (fc replaced with 43-class head):
+Linear(in_features=512, out_features=43, bias=True)
+Total params: 11,198,571
+
+=== Phase 1: Frozen backbone, training fc only ===
+Trainable params (phase 1): 22,059
+[P1] Epoch 1 [0/26640]	Loss: 4.0996
+[P1] Epoch 1 [6400/26640]	Loss: 1.5347
+[P1] Epoch 1 [12800/26640]	Loss: 1.2160
+[P1] Epoch 1 [19200/26640]	Loss: 1.1017
+[P1] Epoch 1 [25600/26640]	Loss: 0.8467
+P1 Epoch 1: train_acc=59.79% test_acc=60.00%
+[P1] Epoch 2 [0/26640]	Loss: 0.9263
+[P1] Epoch 2 [6400/26640]	Loss: 0.7975
+[P1] Epoch 2 [12800/26640]	Loss: 0.7708
+[P1] Epoch 2 [19200/26640]	Loss: 0.7712
+[P1] Epoch 2 [25600/26640]	Loss: 0.5254
+P1 Epoch 2: train_acc=80.11% test_acc=63.07%
+[P1] Epoch 3 [0/26640]	Loss: 0.7609
+[P1] Epoch 3 [6400/26640]	Loss: 0.6127
+[P1] Epoch 3 [12800/26640]	Loss: 0.5609
+[P1] Epoch 3 [19200/26640]	Loss: 0.4912
+[P1] Epoch 3 [25600/26640]	Loss: 0.5312
+P1 Epoch 3: train_acc=85.42% test_acc=65.85%
+[P1] Epoch 4 [0/26640]	Loss: 0.4684
+[P1] Epoch 4 [6400/26640]	Loss: 0.4656
+[P1] Epoch 4 [12800/26640]	Loss: 0.4356
+[P1] Epoch 4 [19200/26640]	Loss: 0.3934
+[P1] Epoch 4 [25600/26640]	Loss: 0.4948
+P1 Epoch 4: train_acc=88.03% test_acc=66.20%
+[P1] Epoch 5 [0/26640]	Loss: 0.4763
+[P1] Epoch 5 [6400/26640]	Loss: 0.4979
+[P1] Epoch 5 [12800/26640]	Loss: 0.4442
+[P1] Epoch 5 [19200/26640]	Loss: 0.4797
+[P1] Epoch 5 [25600/26640]	Loss: 0.3976
+P1 Epoch 5: train_acc=89.56% test_acc=66.56%
+
+=== Phase 2: Unfrozen, fine-tuning all layers ===
+Trainable params (phase 2): 11,198,571
+[P2] Epoch 1 [0/26640]	Loss: 0.4017
+[P2] Epoch 1 [6400/26640]	Loss: 0.1729
+[P2] Epoch 1 [12800/26640]	Loss: 0.1046
+[P2] Epoch 1 [19200/26640]	Loss: 0.1737
+[P2] Epoch 1 [25600/26640]	Loss: 0.0590
+P2 Epoch 1: train_acc=93.52% test_acc=87.71%
+[P2] Epoch 2 [0/26640]	Loss: 0.0425
+[P2] Epoch 2 [6400/26640]	Loss: 0.0065
+[P2] Epoch 2 [12800/26640]	Loss: 0.0139
+[P2] Epoch 2 [19200/26640]	Loss: 0.0092
+[P2] Epoch 2 [25600/26640]	Loss: 0.0677
+P2 Epoch 2: train_acc=99.16% test_acc=90.65%
+[P2] Epoch 3 [0/26640]	Loss: 0.0072
+[P2] Epoch 3 [6400/26640]	Loss: 0.0012
+[P2] Epoch 3 [12800/26640]	Loss: 0.0494
+[P2] Epoch 3 [19200/26640]	Loss: 0.0167
+[P2] Epoch 3 [25600/26640]	Loss: 0.0039
+P2 Epoch 3: train_acc=99.33% test_acc=90.64%
+[P2] Epoch 4 [0/26640]	Loss: 0.0164
+[P2] Epoch 4 [6400/26640]	Loss: 0.0002
+[P2] Epoch 4 [12800/26640]	Loss: 0.0072
+[P2] Epoch 4 [19200/26640]	Loss: 0.0000
+[P2] Epoch 4 [25600/26640]	Loss: 0.0045
+P2 Epoch 4: train_acc=99.85% test_acc=93.08%
+[P2] Epoch 5 [0/26640]	Loss: 0.0027
+[P2] Epoch 5 [6400/26640]	Loss: 0.0002
+[P2] Epoch 5 [12800/26640]	Loss: 0.0000
+[P2] Epoch 5 [19200/26640]	Loss: 0.0001
+[P2] Epoch 5 [25600/26640]	Loss: 0.0002
+P2 Epoch 5: train_acc=99.98% test_acc=93.51%
+[P2] Epoch 6 [0/26640]	Loss: 0.0000
+[P2] Epoch 6 [6400/26640]	Loss: 0.0001
+[P2] Epoch 6 [12800/26640]	Loss: 0.0001
+[P2] Epoch 6 [19200/26640]	Loss: 0.0000
+[P2] Epoch 6 [25600/26640]	Loss: 0.0000
+P2 Epoch 6: train_acc=99.99% test_acc=93.91%
+[P2] Epoch 7 [0/26640]	Loss: 0.0000
+[P2] Epoch 7 [6400/26640]	Loss: 0.0001
+[P2] Epoch 7 [12800/26640]	Loss: 0.0001
+[P2] Epoch 7 [19200/26640]	Loss: 0.0000
+[P2] Epoch 7 [25600/26640]	Loss: 0.0000
+P2 Epoch 7: train_acc=100.00% test_acc=93.98%
+[P2] Epoch 8 [0/26640]	Loss: 0.0000
+[P2] Epoch 8 [6400/26640]	Loss: 0.0000
+[P2] Epoch 8 [12800/26640]	Loss: 0.0000
+[P2] Epoch 8 [19200/26640]	Loss: 0.0000
+[P2] Epoch 8 [25600/26640]	Loss: 0.0000
+P2 Epoch 8: train_acc=100.00% test_acc=94.06%
+[P2] Epoch 9 [0/26640]	Loss: 0.0000
+[P2] Epoch 9 [6400/26640]	Loss: 0.0001
+[P2] Epoch 9 [12800/26640]	Loss: 0.0000
+[P2] Epoch 9 [19200/26640]	Loss: 0.0000
+[P2] Epoch 9 [25600/26640]	Loss: 0.0000
+P2 Epoch 9: train_acc=100.00% test_acc=94.09%
+[P2] Epoch 10 [0/26640]	Loss: 0.0001
+[P2] Epoch 10 [6400/26640]	Loss: 0.0000
+[P2] Epoch 10 [12800/26640]	Loss: 0.0001
+[P2] Epoch 10 [19200/26640]	Loss: 0.0000
+[P2] Epoch 10 [25600/26640]	Loss: 0.0000
+P2 Epoch 10: train_acc=100.00% test_acc=94.09%
+
+Total training time: 846.6s (14.1 min)
+/home/gaurangghadi/Computer Vision/Final_Project/src/train_resnet.py:167: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+
+Final test accuracy: 94.09%
+Model saved to gtsrb_resnet_model.pth
